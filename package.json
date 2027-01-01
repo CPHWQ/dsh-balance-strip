@@ -1,6 +1,6 @@
 {
   "name": "dsh-balance-strip",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "在 DSH 会话页顶部标签行右侧常驻一枚余额胶囊：余额、今日已用（按余额下降估算）、峰谷时段与对应时间区间，一眼可见，不用点击。",
   "type": "module",
   "main": "lib/index.js",
@@ -50,7 +50,7 @@
   "author": "CPHWQ",
   "license": "MIT",
   "scripts": {
-    "check": "node --check lib/index.js && node --check assets/strip.js",
+    "check": "node --check lib/index.js && node --check lib/holidays.js && node --check assets/strip.js",
     "pack:check": "pnpm pack --dry-run"
   }
 }
